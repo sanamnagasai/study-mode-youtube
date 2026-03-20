@@ -1,0 +1,14 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Models / Large files
+*.safetensors
+data/models/
+
+# OS
+.DS_Store
